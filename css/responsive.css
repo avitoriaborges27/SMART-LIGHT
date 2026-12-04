@@ -1,0 +1,29 @@
+@media(max-width:650px){header{padding:15px}.brand{font-size:24px}main{padding:16px 12px 100px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.cols{grid-template-columns:1fr;gap:10px}.panel,.stat{padding:14px}nav button{font-size:10px;padding:7px 2px}h1{font-size:23px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* Interface v2 — referência mobile aprovada */
+:root{--bg:#131514;--panel:#1b1d1b;--line:#343734;--green:#75c54a;--muted:#b5b9b5;--yellow:#ffda55}body{max-width:900px;margin:auto}header{position:relative;background:#090a09;padding:16px 18px 12px;display:grid;grid-template-columns:44px 1fr;gap:10px}header>div:last-child{grid-column:1/-1;text-align:center}.brand{color:var(--green);font-size:24px;letter-spacing:.5px}.institution{justify-content:center}.institution img{max-height:60px;max-width:170px}#menu-toggle{background:transparent;border:0;font-size:23px;padding:4px}#menu:not([hidden]){display:grid;gap:5px;padding:12px;background:#111611}#menu button{text-align:left;display:flex;align-items:center;gap:10px}main{max-width:760px;padding:14px 14px 90px}h1,h2{text-transform:uppercase;font-size:15px;font-weight:650}.heading small{display:none}aside{font-size:11px;text-align:center;padding:7px;margin:10px 0 16px;border-radius:5px}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{display:flex;align-items:center;gap:12px;text-align:left;min-height:88px}.stat svg{width:35px;height:35px;flex-shrink:0;margin:0}.stat small{color:#eee}.stat strong{font-size:12px;color:var(--green);text-transform:uppercase;margin-top:5px}.panel,.stat{border-radius:7px;background:linear-gradient(135deg,#202220,#191b19);padding:14px;margin-bottom:10px}.stats .stat{margin:0}.section-label{margin:16px 0 10px}.primary{background:#39851f;color:white;border-color:#529c35}.danger{background:#ad2222;color:white;border-color:#c13535}.selected{background:#304626;color:#a1e178;border-color:#75c54a}.mode-list{display:grid;gap:10px}.mode-list button{display:flex;align-items:center;gap:16px;text-align:left;padding:16px}.mode-list strong{display:block;text-transform:uppercase;margin-bottom:5px}.mode-symbol{font-size:32px;color:var(--green)}.bulb-art{width:100px;height:135px;position:relative;margin:auto}.bulb-art i{position:absolute;left:13px;top:5px;width:74px;height:92px;border-radius:50% 50% 42% 42%;background:radial-gradient(circle at 30% 20%,#a0a4a0,#515651 65%,#333);clip-path:polygon(0 0,100% 0,100% 58%,75% 86%,70% 100%,30% 100%,25% 86%,0 58%)}.bulb-art b{position:absolute;left:35px;top:96px;width:30px;height:25px;border-radius:3px 3px 10px 10px;background:repeating-linear-gradient(174deg,#bfc0b9 0 3px,#686b65 4px 6px)}.bulb-art.lit{filter:drop-shadow(0 0 18px #ffc72a88)}.bulb-art.lit i{background:radial-gradient(circle at 30% 22%,#fffbd6,#ffdc58 28%,#f6b719 70%,#c78911)}nav{background:#090a09}nav button{max-width:250px}footer{padding-bottom:85px}.logo[hidden]{display:none}@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}.cols{grid-template-columns:1fr 1fr}}@media(max-width:699px){.cols{grid-template-columns:1fr}}
+@media(max-width:650px){
+  header{padding:11px 12px}
+  .header-inner{gap:9px;min-height:58px}
+  .institution{gap:7px}
+  .institution img{width:39px;height:49px}
+  .institution-name b{font-size:10px;letter-spacing:0}
+  .institution-name span{font-size:10px}
+  .institution-name small{font-size:10px;margin-top:3px}
+  .header-divider{height:39px}
+  .product-brand .brand{font-size:clamp(15px,4.3vw,19px);letter-spacing:0}
+  .product-brand small{font-size:9px}
+  #menu-toggle{display:block;font-size:17px;padding:5px 8px;min-height:34px;flex:0 0 auto}
+}
+@media(max-width:370px){
+  .header-inner{gap:6px}
+  .institution img{width:34px;height:44px}
+  .institution-name b{font-size:9px}
+  .institution-name span,.institution-name small{font-size:9px}
+  .product-brand .brand{font-size:14px}
+  .product-brand small{font-size:8px}
+}
+/* Neutraliza regras antigas do cabeçalho e mantém a marca alinhada */
+header{display:block;position:relative}
+header>.header-inner{display:flex;grid-column:auto;text-align:left}
+header .institution{justify-content:flex-start}
+#menu-toggle{display:block}

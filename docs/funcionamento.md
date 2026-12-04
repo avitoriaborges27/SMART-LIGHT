@@ -1,0 +1,3 @@
+# Funcionamento
+
+Automático: movimento liga a saída; quando PIR volta a LOW, inicia o tempo de permanência de 10, 30, 60 ou 120 segundos. Nova detecção cancela o desligamento. Manual: somente comandos explícitos alteram a saída. Desligado: saída LOW. Ao reiniciar, o ESP32 retorna ao modo automático com 30 segundos. Mudanças de tempo reiniciam a contagem de ausência. O PIR detecta movimento, não presença imóvel. O histórico local mantém até 200 eventos separados por modo real/demonstração. O contador físico reinicia com a placa. A última detecção no aplicativo é o horário de recepção local, não um relógio do sensor.

@@ -1,0 +1,1 @@
+O símbolo oficial do IFPA utilizado no cabeçalho está incluído neste diretório como `ifpa-symbol.png`. O cabeçalho combina o símbolo com a identificação textual “Instituto Federal — Pará — Campus Bragança” e a marca SMART LIGHT.
